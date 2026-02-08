@@ -1,0 +1,22 @@
+TITLE: I don't do drugs
+PHOTO: profile.jpg
+BODY:
+This is a short introduction paragraph for the homepage.
+Use this space to describe your interests, focus areas, or what kind of work you enjoy doing.
+Keep it to 2–4 sentences for best visual balance.
+---
+TITLE: What I be doing
+PHOTO:
+BODY:
+I'm trying to learn Vietnamese
+I play pool
+I'm learning group theory
+I like indie music but theres no live music here so it makes me sad
+---
+TITLE: What you’ll find here
+PHOTO:
+BODY:
+This site is organized to show projects, experience, and ways to get in touch.
+Each section is fully modular and driven by simple text files.
+I am not smart enough to code this but I will be one day.
+---

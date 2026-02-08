@@ -1,0 +1,5 @@
+BROWSER_TITLE: Micah Tien Portfolio Epic
+LOGO: MT
+NAME: Micah Tien
+TAGLINE: Hi
+FOOTER_NAME: Micah Tien

@@ -1,0 +1,32 @@
+TITLE: Example Role Title
+SUBTITLE: Organization or Team Name
+DATE: Jan 2023 – Present
+PHOTO: experience-example.png
+BODY:
+Brief one-sentence summary of the role and its scope.
+
+- Responsibility or contribution one
+- Responsibility or contribution two
+- Responsibility or contribution three
+---
+TITLE: Another Experience Entry
+SUBTITLE: Company, Lab, or Group
+DATE: Aug 2021 – Dec 2022
+PHOTO:
+BODY:
+Use this entry to show how roles appear without images.
+
+- Worked on a specific project or initiative
+- Collaborated with a small team
+- Delivered measurable outcomes
+---
+TITLE: Short-Term or Volunteer Role
+SUBTITLE: Community Organization
+DATE: 2020
+PHOTO:
+BODY:
+Short descriptions also work well here.
+
+- Assisted with planning or execution
+- Supported team operations
+---

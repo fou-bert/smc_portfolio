@@ -1,0 +1,22 @@
+TITLE: Email
+PHOTO:
+BODY:
+yourname@example.com
+---
+TITLE: Location
+PHOTO:
+BODY:
+Based in City, State / Country
+---
+TITLE: Online Presence
+PHOTO:
+BODY:
+Website: https://example.com
+GitHub: https://github.com/username
+LinkedIn: https://linkedin.com/in/username
+---
+TITLE: Availability
+PHOTO:
+BODY:
+Open to new opportunities and collaborations.
+---

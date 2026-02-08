@@ -1,0 +1,41 @@
+TITLE: Project Title
+SUBTITLE: SMC — Purdue University
+DATE: Aug 2025–Present
+PHOTO: project-example.png
+BODY:
+An EEG that can read your mind
+- Analog front-end design
+- BLE streaming to phone
+- Miniaturized PCB
+---
+TITLE: Project Title
+SUBTITLE: SMC — Purdue University
+DATE: Aug 2025–Present
+PHOTO: project1.png
+BODY:
+An EEG that can read your mind
+- Analog front-end design
+- BLE streaming to phone
+- Miniaturized PCB
+---
+TITLE: Project Title
+SUBTITLE: SMC — Purdue University
+DATE: Aug 2025–Present
+PHOTO: project1.png
+BODY:
+An EEG that can read your mind
+- Analog front-end design
+- BLE streaming to phone
+- Miniaturized PCB
+---
+TITLE: Project Title
+SUBTITLE: SMC — Purdue University
+DATE: Aug 2025–Present
+PHOTO: project1.png
+BODY:
+An EEG that can read your mind
+- Analog front-end design
+- BLE streaming to phone
+- Miniaturized PCB
+---
+
